@@ -1,0 +1,8 @@
+{
+  "name": "Mehra Foundation",
+  "description": "Independent Android app and game development studio, Google Play publisher, and turnkey source code provider.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

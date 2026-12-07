@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  /* Exact Blue + Gold Color Palette from User Attachment */
+  --color-navy-950: #00065E;
+  --color-navy-900: #000985;
+  --color-cobalt-600: #162DB0;
+  --color-cobalt-700: #102390;
+  --color-gold-600: #D8A900;
+  --color-gold-400: #F5CC00;
+  --color-gold-300: #FFE047;
+  --color-surface-200: #EBEBEB;
+  --color-surface-100: #F6F6F7;
+  --color-ink-900: #0A0E2A;
+  --color-ink-600: #3E4566;
+  --color-ink-500: #5A6282;
+
+  /* Typography System (2+1 Rule + Devanagari Fallback) */
+  --font-display: "Bricolage Grotesque", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink-900);
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #D8A900;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
